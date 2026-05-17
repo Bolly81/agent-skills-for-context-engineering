@@ -4,9 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Agent Skills for Context Engineering — an open collection of 14 Agent Skills teaching context engineering principles for production AI agent systems. Skills are platform-agnostic (Claude Code, Cursor, GitHub Copilot, any Open Plugins-conformant tool).
+Agent Skills for Context Engineering — an open collection of 15 Agent Skills teaching context engineering principles for production AI agent systems. Skills are platform-agnostic (Claude Code, Cursor, GitHub Copilot, any Open Plugins-conformant tool).
 
-**Version**: 2.1.0 | **License**: MIT | **Author**: Muratcan Koylan
+**Version**: 2.2.0 | **License**: MIT | **Author**: Muratcan Koylan
 
 Context engineering is the discipline of curating everything that enters a model's context window (system prompts, tool definitions, retrieved documents, message history, tool outputs) to maximize signal within limited attention budget.
 
@@ -19,12 +19,12 @@ agent-skills-for-context-engineering/
 ├── README.md                         # Primary documentation (update when adding skills)
 ├── CONTRIBUTING.md                   # Contribution guidelines
 ├── template/SKILL.md                 # Canonical skill template — use for new skills
-├── skills/                           # 14 skill directories (each with SKILL.md + references/)
+├── skills/                           # 15 skill directories (each with SKILL.md + references/)
 ├── examples/                         # 5 complete demonstration projects
 ├── docs/                             # Research materials and reference documentation
 ├── researcher/                       # Research output examples (llm-as-a-judge, example_output)
-├── .claude-plugin/marketplace.json   # Claude Code marketplace manifest (1 plugin, 14 skills)
-└── .plugin/plugin.json               # Open Plugins format manifest (v2.1.0)
+├── .claude-plugin/marketplace.json   # Claude Code marketplace manifest (1 plugin, 15 skills)
+└── .plugin/plugin.json               # Open Plugins format manifest (v2.2.0)
 ```
 
 ## Build & Test Commands
@@ -61,7 +61,7 @@ npm run stale-contacts
 
 ## Skill Inventory
 
-All 14 skills live under `skills/`. Each directory contains `SKILL.md` (required), `references/` (required), and optionally `scripts/`.
+All 15 skills live under `skills/`. Each directory contains `SKILL.md` (required), `references/` (required), and optionally `scripts/`.
 
 | Skill Directory | Activation Keywords |
 |---|---|
@@ -79,6 +79,7 @@ All 14 skills live under `skills/`. Each directory contains `SKILL.md` (required
 | `advanced-evaluation/` | implement LLM-as-judge, compare model outputs, mitigate evaluation bias |
 | `project-development/` | start an LLM project, design batch pipeline, evaluate task-model fit |
 | `bdi-mental-states/` | model agent mental states, implement BDI architecture, cognitive agent, RDF context |
+| `pptx/` | create PowerPoint, generate slides, build presentation, parse PPTX, python-pptx, presentation automation |
 
 `bdi-mental-states` is the most reference-heavy skill (4 reference files: bdi-ontology-core, framework-integration, rdf-examples, sparql-competency).
 

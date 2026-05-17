@@ -69,6 +69,14 @@ These skills cover formal cognitive modeling for rational agent systems.
 |-------|-------------|
 | [bdi-mental-states](skills/bdi-mental-states/) | **NEW** Transform external RDF context into agent mental states (beliefs, desires, intentions) using formal BDI ontology patterns for deliberative reasoning and explainability |
 
+### Document Engineering Skills
+
+These skills cover programmatic generation and extraction of structured document formats.
+
+| Skill | Description |
+|-------|-------------|
+| [pptx](skills/pptx/) | **NEW** Build, parse, and transform PowerPoint presentations programmatically — template-based generation, content extraction for RAG, format conversion, and agent-driven slide pipelines |
+
 ## Design Philosophy
 
 ### Progressive Disclosure
@@ -113,7 +121,7 @@ Option B - Direct install via command:
 /plugin install context-engineering@context-engineering-marketplace
 ```
 
-This installs all 14 skills in a single plugin. Skills are activated automatically based on your task context.
+This installs all 15 skills in a single plugin. Skills are activated automatically based on your task context.
 
 ### Skill Triggers
 
@@ -133,6 +141,7 @@ This installs all 14 skills in a single plugin. Skills are activated automatical
 | `advanced-evaluation` | "implement LLM-as-judge", "compare model outputs", "mitigate bias" |
 | `project-development` | "start LLM project", "design batch pipeline", "evaluate task-model fit" |
 | `bdi-mental-states` | "model agent mental states", "implement BDI architecture", "transform RDF to beliefs", "build cognitive agent" |
+| `pptx` | "create a PowerPoint", "generate slides", "build a presentation", "parse PPTX files", "extract text from PowerPoint", "python-pptx", "presentation automation" |
 
 <img width="1014" height="894" alt="Screenshot 2025-12-26 at 12 34 47 PM" src="https://github.com/user-attachments/assets/f79aaf03-fd2d-4c71-a630-7027adeb9bfe" />
 
@@ -153,7 +162,7 @@ curl -o .claude/skills/context-fundamentals.md \
   https://raw.githubusercontent.com/muratcankoylan/Agent-Skills-for-Context-Engineering/main/skills/context-fundamentals/SKILL.md
 ```
 
-Available skills: `context-fundamentals`, `context-degradation`, `context-compression`, `context-optimization`, `latent-briefing`, `multi-agent-patterns`, `memory-systems`, `tool-design`, `filesystem-context`, `hosted-agents`, `evaluation`, `advanced-evaluation`, `project-development`, `bdi-mental-states`
+Available skills: `context-fundamentals`, `context-degradation`, `context-compression`, `context-optimization`, `latent-briefing`, `multi-agent-patterns`, `memory-systems`, `tool-design`, `filesystem-context`, `hosted-agents`, `evaluation`, `advanced-evaluation`, `project-development`, `bdi-mental-states`, `pptx`
 
 ### For Custom Implementations
 
