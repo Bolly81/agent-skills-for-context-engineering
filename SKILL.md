@@ -94,6 +94,7 @@ Internal skills in this collection:
 - [advanced-evaluation](skills/advanced-evaluation/SKILL.md)
 - [project-development](skills/project-development/SKILL.md)
 - [bdi-mental-states](skills/bdi-mental-states/SKILL.md)
+- [xlsx](skills/xlsx/SKILL.md)
 
 External resources on context engineering:
 - Research on attention mechanisms and context window limitations

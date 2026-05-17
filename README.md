@@ -69,6 +69,14 @@ These skills cover formal cognitive modeling for rational agent systems.
 |-------|-------------|
 | [bdi-mental-states](skills/bdi-mental-states/) | **NEW** Transform external RDF context into agent mental states (beliefs, desires, intentions) using formal BDI ontology patterns for deliberative reasoning and explainability |
 
+### Data Processing Skills
+
+These skills address extracting and generating structured data in common formats.
+
+| Skill | Description |
+|-------|-------------|
+| [xlsx](skills/xlsx/) | **NEW** Read, extract, and write Excel workbooks with context-budget awareness — merged cells, multi-sheet aggregation, large-file streaming, and formatted report generation |
+
 ## Design Philosophy
 
 ### Progressive Disclosure
@@ -113,7 +121,7 @@ Option B - Direct install via command:
 /plugin install context-engineering@context-engineering-marketplace
 ```
 
-This installs all 14 skills in a single plugin. Skills are activated automatically based on your task context.
+This installs all 15 skills in a single plugin. Skills are activated automatically based on your task context.
 
 ### Skill Triggers
 
@@ -133,6 +141,7 @@ This installs all 14 skills in a single plugin. Skills are activated automatical
 | `advanced-evaluation` | "implement LLM-as-judge", "compare model outputs", "mitigate bias" |
 | `project-development` | "start LLM project", "design batch pipeline", "evaluate task-model fit" |
 | `bdi-mental-states` | "model agent mental states", "implement BDI architecture", "transform RDF to beliefs", "build cognitive agent" |
+| `xlsx` | "read Excel file", "parse xlsx", "extract spreadsheet data", "write to Excel", "generate Excel report", "process workbook", "handle merged cells" |
 
 <img width="1014" height="894" alt="Screenshot 2025-12-26 at 12 34 47 PM" src="https://github.com/user-attachments/assets/f79aaf03-fd2d-4c71-a630-7027adeb9bfe" />
 
